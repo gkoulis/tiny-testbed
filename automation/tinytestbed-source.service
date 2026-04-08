@@ -1,0 +1,13 @@
+[Unit]
+Description=TinyTestbed Source Service
+After=network.target
+
+[Service]
+User=wolfie
+WorkingDirectory=/home/wolfie/tiny-testbed
+ExecStart=/home/wolfie/tiny-testbed/venv/bin/python -m tinytestbed.main run_telemetry_source MQTT
+Restart=always
+RestartSec=3
+
+[Install]
+WantedBy=multi-user.target

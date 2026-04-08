@@ -1,0 +1,18 @@
+fire
+apscheduler
+pytz
+black
+gpiod
+# RPi.GPIO (?)
+gpiodevice
+pimoroni-bme280
+ltr559
+adafruit-circuitpython-dht
+adafruit-circuitpython-mcp9808
+Adafruit-Blinka
+paho-mqtt
+cachetools
+psutil
+avro
+fastavro
+pandas
